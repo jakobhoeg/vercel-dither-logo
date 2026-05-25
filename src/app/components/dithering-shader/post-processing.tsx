@@ -40,7 +40,7 @@ export const PostProcessing = ({
           label: "Threshold",
         },
         bloom1Intensity: {
-          value: 4.3,
+          value: 3.4,
           min: 0,
           max: 50,
           step: 0.1,

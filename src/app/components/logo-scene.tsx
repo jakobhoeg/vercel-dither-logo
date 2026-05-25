@@ -84,7 +84,7 @@ export function LogoScene() {
     <>
       <Leva collapsed />
       <Canvas
-        camera={{ position: [0, 0, 200], fov: 55 }}
+        camera={{ position: [0, 0, 240], fov: 55 }}
         dpr={[1, 1.5]}
         performance={{ min: 0.5 }}
         gl={{
