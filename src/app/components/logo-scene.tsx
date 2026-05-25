@@ -108,7 +108,7 @@ export function LogoScene() {
             <Center
               scale={modelScale}
               position={[0, 0, 0]}
-              rotation={[0, 5, 0]}
+              rotation={[0, 5.15, 0]}
             >
               <LogoModel />
             </Center>
